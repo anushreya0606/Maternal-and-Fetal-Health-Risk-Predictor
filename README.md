@@ -12,6 +12,7 @@ Features
 Predicts maternal risk category (Low / Medium / High)
 Uses classification algorithms for model training
 Provides insights into key health indicators affecting pregnancy risk
+
 Technology Stack
 Python
 Scikit-learn
@@ -19,6 +20,8 @@ Pandas
 NumPy
 Matplotlib
 Jupyter Notebook
+
 How to Run
 Clone the repository
+
 git clone https://github.com/khushi-sharma2506/Maternal-Fetal-Health-Risk-Predictor.gi
